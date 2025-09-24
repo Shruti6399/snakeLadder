@@ -1,0 +1,7 @@
+C:\AspCore9\SnakeLadder\bin\Debug\SnakeLadder.exe.config
+C:\AspCore9\SnakeLadder\bin\Debug\SnakeLadder.exe
+C:\AspCore9\SnakeLadder\bin\Debug\SnakeLadder.pdb
+C:\AspCore9\SnakeLadder\obj\Debug\SnakeLadder.csproj.AssemblyReference.cache
+C:\AspCore9\SnakeLadder\obj\Debug\SnakeLadder.csproj.CoreCompileInputs.cache
+C:\AspCore9\SnakeLadder\obj\Debug\SnakeLadder.exe
+C:\AspCore9\SnakeLadder\obj\Debug\SnakeLadder.pdb
